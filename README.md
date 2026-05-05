@@ -37,3 +37,4 @@ Durante el desarrollo se utilizó inteligencia artificial (asistente GitHub Copi
 - `lib/menu.ex` – Interfaz por consola.
 - `lib/gimnasio/application.ex` – Configuración para arranque automático.
 - `test/gimnasio_test.exs` – Pruebas unitarias.
+:)
