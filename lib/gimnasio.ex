@@ -146,4 +146,4 @@ defmodule Gimnasio do
       |> Enum.filter(fn socio -> nombre_clase in socio.clases end)
     {:ok, socios}
   end
-end
+end'9
